@@ -1,1 +1,1 @@
-Your questions here.
+I still don't understand the differences between implements and extends. I understand that they are all kind of inheritance. However, why do they need to create both of them?
