@@ -12,7 +12,7 @@ public class Thrombolytic extends Medicine {
 
    @Override
    public double minimumTemperature() {
-      System.out.println("Getting the minimum safe temperature for Thrombolytic drug.");
+      System.out.println("Getting the minimum safe temperature for a Thrombolytic drug.");
       return 39.2;
    }
 
